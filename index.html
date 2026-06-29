@@ -1,0 +1,53 @@
+---
+title: Home
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>{{ site.title }}</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #222;
+    }
+
+    main {
+      padding: 24px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      font-size: 48px;
+    }
+
+    p {
+      margin-top: 0;
+      font-size: 20px;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>{{ site.title }}</h1>
+    <p>{{ site.description }}</p>
+  </main>
+</body>
+</html>
+
